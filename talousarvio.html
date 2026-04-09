@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+	<meta charset="utf-8">
+	<title>Talousarvio</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style/style.css">
+    <style>
+    img {
+        width: 100%;
+        height: auto;
+    }
+    </style>    
+</head>
+<body style="margin-left: 20%; margin-right: 20%;">
+
+   <header>
+        <h1>Lappeenrannan kotisivut</h1>
+
+		
+        <nav>
+            <ul>
+                <li><a href="index.html">Etusivu</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="matkailu.html">Matkailu</a></li>
+				<li><a href="talousarvio.html">Talousarvio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<h1>Lappeenrannan talousarvio 2026</h1>
+
+<img src="img/talousarvio.jpg" width="350" height="350" alt="kuva">
+
+<table>
+    <tr style="background-color: green">
+        <th>Talouden osa</th>
+        <th>Summa (€)</th>
+    </tr>
+    <tr>
+        <td>Vuosikate</td>
+        <td>24 000 000</td>
+    </tr>
+    <tr>
+        <td>Investoinnit 2026</td>
+        <td>44 000 000</td>
+    </tr>
+    <tr>
+        <td>Investoinnit tulevina vuosina</td>
+        <td>70 000 000</td>
+    </tr>
+    <tr>
+        <td>Lainanotto</td>
+        <td>20 000 000</td>
+    </tr>
+</table>
+
+<h2><strong>Lappeenranta</strong>-humppa Erkki Junkkarisen esittämänä:</h2>
+
+<audio controls>
+ <source src="img/erkki_junkkarinen_lappeenrantaan.mp3" type="audio/mpeg">
+</audio>
+
+<p>
+<a href="https://www.lappeenranta.fi/" target="_blank">Lappeenrannan kotisivut</a>
+</p>
+
+<h2>Kirjaston palautekysely</h2>
+
+   <h1>Anna palautetta: Kirjasto</h1>
+    <p>Kirjoita palautteesi kirjaston toiminnasta. (*) -merkillä merkityt kentät ovat pakollisia. </p>
+
+    <form action="#" method="post">
+
+        <label for="aihe">Aihe *</label><br>
+        <input type="text" id="aihe" name="aihe" placeholder="Esim. Asiakaspalvelu"><br><br>
+
+        <label for="luonne">Palautteen luonne *</label><br>
+        <select id="luonne" name="luonne">
+            <option value="">Valitse...</option>
+            <option value="kiitos">Kiitos</option>
+            <option value="ehdotus">Kehitysehdotus</option>
+            <option value="palaute">Muu palaute</option>
+        </select><br><br>
+
+        <label for="palaute">Palauteteksti *</label><br>
+        <textarea id="palaute" name="palaute" rows="6" cols="50"
+                  placeholder="Kirjoita palautteesi tähän..."></textarea><br><br>
+
+        <hr>
+
+
+
+        <h2>Yhteystiedot</h2>
+
+        <label for="etunimi">Etunimi</label><br>
+        <input type="text" id="etunimi" name="etunimi"><br><br>
+
+        <label for="sukunimi">Sukunimi</label><br>
+        <input type="text" id="sukunimi" name="sukunimi"><br><br >
+
+        <label for="email">Sähköposti</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="puhelin">Puhelin</label><br>
+        <input type="tel" id="puhelin" name="puhelin"><br><br>
+
+        <input type="checkbox" id="vastaus" name="vastaus">
+        <label for="vastaus">Haluan vastauksen sähköpostiini</label><br><br>
+
+        <input type="checkbox" id="ehdot" name="ehdot">
+        <label for="ehdot">Hyväksyn palvelun käyttöehdot</label><br><br>
+
+
+        <button type="submit">LÄHETÄ</button>
+		
+		
+		
+		
+		
+    </form>
+
+</body>
+</html>
